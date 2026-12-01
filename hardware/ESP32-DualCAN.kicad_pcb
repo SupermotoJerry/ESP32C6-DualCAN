@@ -4274,7 +4274,7 @@
 				)
 			)
 		)
-		(property "Value" "SMF58A"
+		(property "Value" "SMF24A"
 			(at 0 2.1 90)
 			(layer "F.Fab")
 			(uuid "4b3d1209-5842-4cf5-92e9-b7cddb5e093c")
@@ -4311,7 +4311,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C42371753"
+		(property "LCSC" "C169430"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8748,7 +8748,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd exclude_from_pos_files exclude_from_bom)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.21 1)

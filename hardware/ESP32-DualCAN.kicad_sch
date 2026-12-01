@@ -4557,7 +4557,7 @@
 		)
 		(uuid "ae1bcb69-0588-4ac0-b0ee-b0003e840613")
 	)
-	(text "12V-58V"
+	(text "9V-16V"
 		(exclude_from_sim no)
 		(at 18.288 29.21 0)
 		(effects
@@ -4567,7 +4567,7 @@
 		)
 		(uuid "06d2f42d-dacb-4f8c-84b2-dc13032534ac")
 	)
-	(text "won't do much"
+	(text "16V max. Use SMF58A for 48V"
 		(exclude_from_sim no)
 		(at 83.566 42.164 0)
 		(effects
@@ -4577,7 +4577,7 @@
 		)
 		(uuid "1ff8204d-62d5-4660-8501-4d05518f2dc3")
 	)
-	(text "It is possible to skip our DCDC converter \nwith ESP32-C6-Zero-B. However then \nwe need to swith to TCAN3413 and run it from 3.3V.\nSMF30CA adds better protection for integrated SY8301."
+	(text "It is possible to skip our DCDC converter \nwith ESP32-C6-Zero-B. However then \nwe need to swith to TCAN3413 and run it from 3.3V.\nSMF30CA adds better protection for integrated SY8301.\nD5 fitted: 12/16V cars only. DNP on 48V (Cybertruck)."
 		(exclude_from_sim no)
 		(at 228.346 59.182 0)
 		(effects
@@ -4598,17 +4598,6 @@
 			(justify left)
 		)
 		(uuid "26d09f1d-be04-439e-975b-474cf3531b12")
-	)
-	(text "v1.0 - old ESP32-C6-SuperMini SMD placement"
-		(exclude_from_sim no)
-		(at 98.806 229.616 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2ff0d05c-ca4b-411a-b1a2-3869c759d748")
 	)
 	(text "Dorky\nCommander"
 		(exclude_from_sim no)
@@ -4634,17 +4623,6 @@
 		)
 		(uuid "af83d6ef-5bea-4ead-a5c9-3024808f1450")
 	)
-	(text "ESP32-C6-SuperMini also can be attached using pin headers.\nNote, the pin config would need to be changed in the firmware"
-		(exclude_from_sim no)
-		(at 186.436 229.616 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "bc3e0d3b-7f63-4144-a02b-8c6f0560fd9f")
-	)
 	(text "CAN Transceiver Current:\n0.01 mA - Standby\n4.5 mA - Idle\n70 mA - Active Transmit\n"
 		(exclude_from_sim no)
 		(at 198.12 89.154 0)
@@ -4656,7 +4634,7 @@
 		)
 		(uuid "c8c7414d-7263-4760-bf58-5c3bfd891f8f")
 	)
-	(text "VOUT = 0.765V (1+(R1/R2))=5.24V"
+	(text "VOUT = 0.765V (1+(R8/R9))=5.05V"
 		(exclude_from_sim no)
 		(at 152.654 48.26 0)
 		(effects
@@ -4689,12 +4667,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "099ded96-c6ac-4855-b1d2-00f35958fa2c")
-	)
-	(junction
-		(at 215.9 146.05)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0cb58e9f-2bea-40bf-a494-e58037fdb35f")
 	)
 	(junction
 		(at 68.58 181.61)
@@ -5040,26 +5012,6 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 246.38) (xy 121.92 246.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "013f3a39-e520-4a7b-8971-e32cdde33217")
-	)
-	(wire
-		(pts
-			(xy 234.95 254) (xy 245.11 254)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "01aefbab-5f32-46cc-ad2d-6642fd6415d4")
-	)
-	(wire
-		(pts
 			(xy 128.27 31.75) (xy 129.54 31.75)
 		)
 		(stroke
@@ -5160,16 +5112,6 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 241.3) (xy 121.92 241.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12503670-0e98-47aa-967c-2f09c5800b04")
-	)
-	(wire
-		(pts
 			(xy 149.86 29.21) (xy 157.48 29.21)
 		)
 		(stroke
@@ -5200,26 +5142,6 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 259.08) (xy 209.55 259.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19a8bdc6-0ca0-47a1-b619-ca11f4045a5d")
-	)
-	(wire
-		(pts
-			(xy 218.44 146.05) (xy 215.9 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ad05b97-59d9-45ca-8008-65ee754e10bb")
-	)
-	(wire
-		(pts
 			(xy 35.56 181.61) (xy 35.56 182.88)
 		)
 		(stroke
@@ -5237,16 +5159,6 @@
 			(type default)
 		)
 		(uuid "2187a800-c235-4804-835a-20ed3e7a653a")
-	)
-	(wire
-		(pts
-			(xy 198.12 246.38) (xy 209.55 246.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "221925d8-7744-4082-af91-5236bdeffab1")
 	)
 	(wire
 		(pts
@@ -5320,16 +5232,6 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 254) (xy 209.55 254)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "363f8fa3-2a27-465f-af64-d5245944df10")
-	)
-	(wire
-		(pts
 			(xy 110.49 91.44) (xy 125.73 91.44)
 		)
 		(stroke
@@ -5337,16 +5239,6 @@
 			(type default)
 		)
 		(uuid "36dc9671-f8bf-43f9-805b-fdec2dde587b")
-	)
-	(wire
-		(pts
-			(xy 156.21 254) (xy 147.32 254)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3838b13a-f7c3-4a87-ae58-6be496881722")
 	)
 	(wire
 		(pts
@@ -5410,16 +5302,6 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 241.3) (xy 209.55 241.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ba35642-9cff-4509-8e6f-df022568a052")
-	)
-	(wire
-		(pts
 			(xy 123.19 102.87) (xy 132.08 102.87)
 		)
 		(stroke
@@ -5437,16 +5319,6 @@
 			(type default)
 		)
 		(uuid "5208638d-b7af-45c6-823d-1c72e903696e")
-	)
-	(wire
-		(pts
-			(xy 156.21 251.46) (xy 147.32 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "527b5f4f-094c-4da5-89dc-d4c4c5077a90")
 	)
 	(wire
 		(pts
@@ -5508,16 +5380,6 @@
 		)
 		(uuid "5ff485f7-4513-4f44-8ab3-227e723bf12b")
 	)
-	(wire
-		(pts
-			(xy 116.84 243.84) (xy 121.92 243.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "602df423-89f6-41ca-9cac-fd197529f68d")
-	)
 	(polyline
 		(pts
 			(xy 245.11 41.91) (xy 245.11 53.34)
@@ -5540,16 +5402,6 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 251.46) (xy 121.92 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "65b20f8b-6aed-47cb-8d85-00f6b76db027")
-	)
-	(wire
-		(pts
 			(xy 242.57 151.13) (xy 242.57 143.51)
 		)
 		(stroke
@@ -5557,16 +5409,6 @@
 			(type default)
 		)
 		(uuid "670e37ad-705d-46d5-9941-f65473e2c6e6")
-	)
-	(wire
-		(pts
-			(xy 156.21 248.92) (xy 147.32 248.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6771431d-8ad8-4428-9ae9-9952fca9ef16")
 	)
 	(wire
 		(pts
@@ -5790,26 +5632,6 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 256.54) (xy 245.11 256.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91bd3bae-991d-48b1-ba74-af6aa63987d8")
-	)
-	(wire
-		(pts
-			(xy 204.47 243.84) (xy 209.55 243.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92d95938-5fc0-42c5-8e6e-276829a5ba92")
-	)
-	(wire
-		(pts
 			(xy 68.58 181.61) (xy 73.66 181.61)
 		)
 		(stroke
@@ -5980,26 +5802,6 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 256.54) (xy 209.55 256.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4f7cd08-e75a-4acb-b007-89bb2f52921f")
-	)
-	(wire
-		(pts
-			(xy 200.66 251.46) (xy 209.55 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8442e08-6da8-4f59-9fb2-a3ba9d861720")
-	)
-	(wire
-		(pts
 			(xy 190.5 39.37) (xy 190.5 40.64)
 		)
 		(stroke
@@ -6160,16 +5962,6 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 254) (xy 121.92 254)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d89945b1-1cef-4173-8b13-2c72ce6e68b6")
-	)
-	(wire
-		(pts
 			(xy 132.08 90.17) (xy 125.73 90.17)
 		)
 		(stroke
@@ -6257,16 +6049,6 @@
 			(type default)
 		)
 		(uuid "e7351382-ce17-44d1-824c-4d770e29be4f")
-	)
-	(wire
-		(pts
-			(xy 156.21 256.54) (xy 147.32 256.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e73944f2-0a39-42bb-9009-2fe5a08f6c90")
 	)
 	(wire
 		(pts
@@ -10718,16 +10500,6 @@
 			"hIRvBVn2/werqH0IUtwg2wAAAABJRU5ErkJggg=="
 		)
 	)
-	(label "+5V"
-		(at 198.12 29.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "35417b07-c0b2-4c40-9faa-38015fb3088d")
-	)
 	(label "BATT_Diode"
 		(at 91.44 26.67 0)
 		(effects
@@ -10737,30 +10509,6 @@
 			(justify left bottom)
 		)
 		(uuid "747dd4cb-1954-478e-ae26-d3b8b6a07b99")
-	)
-	(global_label "CAN0_TXD"
-		(shape output)
-		(at 200.66 254 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "086a8b1a-635e-4bef-ac14-69353721e7c6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 188.3615 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 	)
 	(global_label "CAN1_H"
 		(shape bidirectional)
@@ -10775,30 +10523,6 @@
 		(uuid "088ecf10-8afa-4248-9d89-cb23c1463103")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 38.2368 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "CAN1_RXD"
-		(shape input)
-		(at 200.66 256.54 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2902ebca-e224-4c35-90ea-f1d57da0bc0a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 188.0591 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10831,30 +10555,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "CAN0_RS"
-		(shape input)
-		(at 245.11 254 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4e47e191-53f7-492e-9589-5f64f204372e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 256.4409 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -10895,78 +10595,6 @@
 		(uuid "58353a06-23a4-4b46-ba6b-4a9f14e58a79")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 38.5392 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "CAN0_TXD"
-		(shape output)
-		(at 156.21 251.46 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5ae90bd3-3e4f-4c8c-9112-b5dc32ae1ef9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 168.5085 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "CAN1_TXD"
-		(shape output)
-		(at 156.21 256.54 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5d9c005c-9862-433f-b7df-144c95fa25c3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 168.5085 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "CAN1_RS"
-		(shape input)
-		(at 111.76 254 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "63a3c04c-2bfe-4e4e-8d51-f54c095d37dd")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 100.4291 254 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11074,30 +10702,6 @@
 			)
 		)
 	)
-	(global_label "CAN0_RS"
-		(shape input)
-		(at 111.76 251.46 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "84a2741e-d549-489e-af39-224c77ddca3f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 100.4291 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "CAN0_RXD"
 		(shape output)
 		(at 209.55 96.52 180)
@@ -11159,54 +10763,6 @@
 		(uuid "979c95be-7ea5-4d1b-a7a1-d4735377c9d1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 197.2515 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "CAN1_RS"
-		(shape input)
-		(at 245.11 256.54 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "97ba565d-98a8-4509-9360-24da1f24636a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 256.4409 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "CAN1_TXD"
-		(shape output)
-		(at 200.66 259.08 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ada77fc7-3d41-433d-8000-b7d1db8c968c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 188.3615 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11290,30 +10846,6 @@
 			)
 		)
 	)
-	(global_label "CAN0_RXD"
-		(shape input)
-		(at 200.66 251.46 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "bcae37ec-4549-4436-9ed9-17645eafe580")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 188.0591 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "CAN1_TXD"
 		(shape output)
 		(at 123.19 102.87 180)
@@ -11359,30 +10891,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "CAN1_RXD"
-		(shape input)
-		(at 156.21 254 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "dbec0b0a-00f3-4000-b7e4-f570f45be925")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 168.8109 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -11447,30 +10955,6 @@
 		(uuid "e086bcaf-5c64-4a2e-8541-b8eadf524dc3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 279.2632 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "CAN0_RXD"
-		(shape input)
-		(at 156.21 248.92 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e5c1ae8d-e023-49ad-a8cf-f8540ea82534")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 168.8109 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12293,140 +11777,6 @@
 		)
 	)
 	(symbol
-		(lib_id "esp:ESP32-C6-SuperMini")
-		(at 134.62 252.73 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "258bccc2-a730-4ef4-83ac-9a5bbc4fa3af")
-		(property "Reference" "U2"
-			(at 134.366 235.712 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ESP32-C6-SuperMini"
-			(at 134.62 237.998 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "lib:ESP32-C6-SuperMini"
-			(at 134.62 252.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 134.62 252.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 134.62 252.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "19b18bd4-0a75-4a16-8ba7-9b98a740d923")
-		)
-		(pin "14"
-			(uuid "7fea5439-6774-452a-a601-f6fa0e065f76")
-		)
-		(pin "8"
-			(uuid "a89ac1fb-f97a-4cd9-8c84-b9f78600913b")
-		)
-		(pin "3"
-			(uuid "e6984491-a83e-4160-bcd1-b8af980fcafe")
-		)
-		(pin "5"
-			(uuid "840b3c34-9430-45d7-88c7-7b9eb5534f55")
-		)
-		(pin "17"
-			(uuid "6de41a4a-341f-4b27-96c6-6cfe651da0c0")
-		)
-		(pin "9"
-			(uuid "8b0536bf-2725-48b8-8b81-ffe1f07201fc")
-		)
-		(pin "7"
-			(uuid "53b1c3cf-6fb6-4197-b043-4d29e9b9baf0")
-		)
-		(pin "11"
-			(uuid "c17e0113-cb5e-4440-9797-039b8abea635")
-		)
-		(pin "12"
-			(uuid "50898063-0726-438d-884c-8b8ff48092b7")
-		)
-		(pin "16"
-			(uuid "b78f7542-1c40-4e8a-8e8c-b4791f8fdaa7")
-		)
-		(pin "19"
-			(uuid "62d7160e-1a02-4769-9e5a-1e68c87ca15d")
-		)
-		(pin "18"
-			(uuid "bca19e0c-6343-400e-85a2-e623f8349180")
-		)
-		(pin "1"
-			(uuid "f5c3d4d7-75d7-4bfb-9402-791be33fa457")
-		)
-		(pin "20"
-			(uuid "bccad6e2-08cb-4478-a00a-ad231aa889c8")
-		)
-		(pin "15"
-			(uuid "45d64a3e-6cae-435a-86d5-938e6876853f")
-		)
-		(pin "2"
-			(uuid "d752b6c3-b562-4691-beb5-49054f4d1e2e")
-		)
-		(pin "10"
-			(uuid "bc61ec1b-cece-4e54-9380-ad8440c6def5")
-		)
-		(pin "6"
-			(uuid "e09ffe2e-8cc8-4351-a090-2cf1fa49fa27")
-		)
-		(pin "13"
-			(uuid "33822237-48bf-47c6-9292-c5dce07b59c8")
-		)
-		(instances
-			(project "ESP32-DualCAN"
-				(path "/a48c7dca-4b22-4e27-9aac-33c63a3c6130"
-					(reference "U2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Diode:1N5819")
 		(at 165.1 33.02 270)
 		(unit 1)
@@ -12511,83 +11861,6 @@
 			(project "ESP32-DualCAN"
 				(path "/a48c7dca-4b22-4e27-9aac-33c63a3c6130"
 					(reference "D6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 116.84 241.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "30baea28-4861-470c-a8d0-b8e92fa74435")
-		(property "Reference" "#PWR03"
-			(at 116.84 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VCC"
-			(at 116.5919 237.0921 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 116.84 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 116.84 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 116.84 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0c27a64c-7359-4aec-b2d3-3a458344986b")
-		)
-		(instances
-			(project "ESP32-DualCAN"
-				(path "/a48c7dca-4b22-4e27-9aac-33c63a3c6130"
-					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -12784,140 +12057,6 @@
 			(project "ESP32-DualCAN"
 				(path "/a48c7dca-4b22-4e27-9aac-33c63a3c6130"
 					(reference "R13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "esp:ESP32-C6-SuperMini")
-		(at 222.25 252.73 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3415172a-0e58-4bf5-96b1-37a5094c292a")
-		(property "Reference" "U6"
-			(at 221.996 235.712 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ESP32-C6-SuperMini"
-			(at 222.25 237.998 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "lib:ESP32-C6-SuperMini"
-			(at 222.25 252.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 222.25 252.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 222.25 252.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "3a7ef117-300e-424e-aaf1-28bed2745067")
-		)
-		(pin "14"
-			(uuid "eb79795b-c65f-4b94-9bd4-d948f2fd0375")
-		)
-		(pin "8"
-			(uuid "93efc253-6285-4968-9ec7-9f711d79280a")
-		)
-		(pin "3"
-			(uuid "22146206-8de6-4d23-84c5-42d7f3573196")
-		)
-		(pin "5"
-			(uuid "1b504bcb-83cd-4656-958c-4ebca7749bff")
-		)
-		(pin "17"
-			(uuid "dc585d72-0c6d-460f-96a6-8d2e2b62d328")
-		)
-		(pin "9"
-			(uuid "a239bb5e-84b0-4de0-9731-0b1ae3d247d2")
-		)
-		(pin "7"
-			(uuid "6eb07cf2-b331-4a29-b395-00794814da3e")
-		)
-		(pin "11"
-			(uuid "9cb5f125-6a84-424e-b925-33279da142aa")
-		)
-		(pin "12"
-			(uuid "c32a5b2a-b59c-420f-97ac-47a363817108")
-		)
-		(pin "16"
-			(uuid "defd236e-9731-4d08-a655-a78eff1907ef")
-		)
-		(pin "19"
-			(uuid "a3bb756a-fb4e-4ccc-8aba-3160caa15477")
-		)
-		(pin "18"
-			(uuid "665f4bb4-a1ca-4a4d-a095-231071630553")
-		)
-		(pin "1"
-			(uuid "c13974ed-b477-45f8-bff9-19446a026f5d")
-		)
-		(pin "20"
-			(uuid "b637ae80-8e42-4e5a-8902-d8a7ea9b0b5e")
-		)
-		(pin "15"
-			(uuid "6637767c-d313-4a00-a4ed-02a1b23b75eb")
-		)
-		(pin "2"
-			(uuid "a4ccc2f3-0923-49c3-8e15-a8932bbd943d")
-		)
-		(pin "10"
-			(uuid "60909af6-ea06-45b5-92b4-97268fbd3024")
-		)
-		(pin "6"
-			(uuid "00a86234-952e-4333-ba84-4cad735fed02")
-		)
-		(pin "13"
-			(uuid "dd38137f-5eeb-4bee-a3b1-c174593c3ab9")
-		)
-		(instances
-			(project "ESP32-DualCAN"
-				(path "/a48c7dca-4b22-4e27-9aac-33c63a3c6130"
-					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -13322,85 +12461,6 @@
 			(project "ESP32-DualCAN"
 				(path "/a48c7dca-4b22-4e27-9aac-33c63a3c6130"
 					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 116.84 243.84 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "46c85d5f-a426-4554-ada8-0e7679a40172")
-		(property "Reference" "#PWR04"
-			(at 110.49 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 114.3 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 116.84 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 116.84 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 116.84 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "974ac8fd-3d34-4daa-b8cf-99d3b7ce3b41")
-		)
-		(instances
-			(project "ESP32-DualCAN"
-				(path "/a48c7dca-4b22-4e27-9aac-33c63a3c6130"
-					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -14777,162 +13837,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 204.47 241.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "84084d97-c38b-4ff0-a8c9-35505efa06a7")
-		(property "Reference" "#PWR015"
-			(at 204.47 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VCC"
-			(at 204.2219 237.0921 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 204.47 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 204.47 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 204.47 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "11d39701-158d-439f-9569-c4614d5373b9")
-		)
-		(instances
-			(project "ESP32-DualCAN"
-				(path "/a48c7dca-4b22-4e27-9aac-33c63a3c6130"
-					(reference "#PWR015")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 204.47 243.84 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8454038b-2bfe-4670-8a0a-01d09fa47f92")
-		(property "Reference" "#PWR030"
-			(at 198.12 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 201.93 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 204.47 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 204.47 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 204.47 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7ac9486f-6f08-4d91-abe4-f66405ea377d")
-		)
-		(instances
-			(project "ESP32-DualCAN"
-				(path "/a48c7dca-4b22-4e27-9aac-33c63a3c6130"
-					(reference "#PWR030")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "pspice:INDUCTOR")
 		(at 171.45 29.21 0)
 		(unit 1)
@@ -15539,83 +14443,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 198.12 246.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "975c24bd-616d-4eb4-ad5a-739a40fb685a")
-		(property "Reference" "#PWR029"
-			(at 198.12 250.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 197.8719 242.1721 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 198.12 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 198.12 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3318d71a-2fff-46a7-a929-cb9b5c3d8289")
-		)
-		(instances
-			(project "ESP32-DualCAN"
-				(path "/a48c7dca-4b22-4e27-9aac-33c63a3c6130"
-					(reference "#PWR029")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:Conn_01x06_Socket")
 		(at 85.09 184.15 0)
 		(unit 1)
@@ -15793,83 +14620,6 @@
 			(project "ESP32-DualCAN"
 				(path "/a48c7dca-4b22-4e27-9aac-33c63a3c6130"
 					(reference "R9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 110.49 246.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a86ee1bf-eeb5-4eb8-8dd0-ba32e34b670e")
-		(property "Reference" "#PWR022"
-			(at 110.49 250.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 110.2419 242.1721 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 110.49 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 110.49 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 110.49 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8eb6cafb-3344-44fa-9dc6-43bd7ae7c7a0")
-		)
-		(instances
-			(project "ESP32-DualCAN"
-				(path "/a48c7dca-4b22-4e27-9aac-33c63a3c6130"
-					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -16741,7 +15491,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMF58A"
+		(property "Value" "SMF24A"
 			(at 75.946 39.878 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16785,7 +15535,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C42371753"
+		(property "LCSC" "C169430"
 			(at 80.01 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -17416,7 +16166,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files no)
 		(dnp no)
