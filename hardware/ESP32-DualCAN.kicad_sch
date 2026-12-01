@@ -4533,30 +4533,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(rectangle
-		(start 96.52 226.06)
-		(end 173.99 270.51)
-		(stroke
-			(width 0)
-			(type dash)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "77467e43-1926-49c1-a09e-ab3ee69cbb9f")
-	)
-	(rectangle
-		(start 184.15 226.06)
-		(end 261.62 270.51)
-		(stroke
-			(width 0)
-			(type dash)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "ae1bcb69-0588-4ac0-b0ee-b0003e840613")
-	)
 	(text "9V-16V"
 		(exclude_from_sim no)
 		(at 18.288 29.21 0)
