@@ -11388,7 +11388,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n 50V"
+		(property "Value" "100n 100V"
 			(at 110.49 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13721,7 +13721,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n 50V"
+		(property "Value" "100n 100V"
 			(at 34.29 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13855,7 +13855,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5832391"
+		(property "LCSC" "C53224120"
 			(at 171.45 29.21 0)
 			(hide yes)
 			(show_name no)

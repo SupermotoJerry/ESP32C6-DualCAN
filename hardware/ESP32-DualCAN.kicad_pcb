@@ -1469,7 +1469,7 @@
 				)
 			)
 		)
-		(property "Value" "100n 50V"
+		(property "Value" "100n 100V"
 			(at 0 1.43 270)
 			(layer "F.Fab")
 			(uuid "3ccd6277-1742-452d-ac85-606490d2dd53")
@@ -5925,7 +5925,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5832391"
+		(property "LCSC" "C53224120"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6806,7 +6806,7 @@
 				)
 			)
 		)
-		(property "Value" "100n 50V"
+		(property "Value" "100n 100V"
 			(at 0 1.43 270)
 			(layer "F.Fab")
 			(uuid "4c411245-079d-4961-b385-0b1cbe1e03a5")
